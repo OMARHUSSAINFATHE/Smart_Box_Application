@@ -8,16 +8,14 @@ class LoginPage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.lightBlue,
+      backgroundColor: Colors.white,
       body: SafeArea(
         child: Padding(
           padding: const EdgeInsets.all(24),
           child: Column(
             children: [
               const Image(
-                width: 200,
-                height: 150,
-                image: AssetImage("images/logo3.png"),
+                image: AssetImage("images/logo.jpg"),
               ),
               const SizedBox(height: 20),
               const TextField(decoration: InputDecoration(labelText: "Email")),
