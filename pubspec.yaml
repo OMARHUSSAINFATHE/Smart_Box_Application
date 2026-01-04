@@ -62,8 +62,7 @@ flutter:
   assets:
      - images/splashscreen.jpg
      - images/box.png
-     - images/logo.jpg
-     - images/logo2.jpg
+     - images/logo3.png
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images
